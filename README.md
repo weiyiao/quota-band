@@ -26,6 +26,7 @@ claude plugin install quota-band --marketplace weiyiao/quota-band
 
 ## 限制
 
+- 安裝後要開新的本機 session 才會顯示；安裝前就開著的 session 不會出現額度列。
 - 數字來自這個 session 最近一次收到的 Claude 回應；其他裝置的用量要等下次回應才會反映。
 - 第一次回應前沒有資料；過了重設時間會等待新資料，不自行估算。
 - 需要 Claude 訂閱方案；沒有額度資料的帳號會顯示「尚無資料」。
