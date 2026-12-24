@@ -2,5 +2,6 @@
   "name": "quota-band",
   "version": "0.1.0",
   "description": "在輸入框上方常駐顯示 Claude 5 小時與每週額度",
+  "author": { "name": "weiyiao" },
   "types": "./types/index.d.ts"
 }

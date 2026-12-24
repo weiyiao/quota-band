@@ -1,5 +1,6 @@
 {
   "name": "quota-band",
+  "description": "在 Claude Code 輸入框上方顯示 5 小時與每週額度的 mod",
   "owner": { "name": "weiyiao" },
   "plugins": [{ "name": "quota-band", "source": "./" }]
 }
